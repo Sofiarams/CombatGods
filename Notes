@@ -1,0 +1,6 @@
+Combat Gods é um jogo de combate 2D feito inteiramente em Python. O jogo conta com 3 fases, começando mais tranquila e ficando progressivamente mais difícil. Na fase final, o inimigo utiliza Inteligência Artificial para tentar prever sua movimentação e seus próximos ataques — exigindo que o jogador seja imprevisível para conseguir vencer.
+
+Projeto desenvolvido na disciplina de A3 de Governança de TI do curso de Engenharia de Software da Universidade São Judas Tadeu.
+Colaboradores: Kevin Loran, Sofia Ramos, Juan Fiorentine e Luiz Henrique.
+
+Vercel: combatgodss.vercel.app
